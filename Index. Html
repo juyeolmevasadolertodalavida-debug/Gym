@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página de inicio</title>
+  
+</head>
+
+<body>
+  <h1>Muscle Gym</h1>
+  <img src="gym.jpg"
+  height=150
+  <h2>Gain your own self!</h2>
+  <p>Wear your body with confidence and <i>transform</i> yourself into the new <b>YOU</b></p>
+  <ul>
+    <li>jdjd</li>
+    <li>bdnzjz </li>
+    <li>ndndn</li>
+    <li>jdjz</li>
+    <li>bzjz</li>
+    <li>uduyd</li>
+    
+      </ul>
+    
+    
+    
+    <table border=1>
+      <caption>i do not nou</caption>
+      <tr>
+        <th>Monday</th>
+         <th>tuesday</th>
+         <th>wednesday</th>
+         <th>thursday</th>
+         <th>friday</th>
+         </tr>
+         <td>jdjd</td>
+         <td>kk</td>
+         <td>uu</td>
+         <td>ll</td>
+         <td>pp</td>
+      
+      
+      
+      
+      
+      
+    </table>
+
+  
+  
+  
+  
+  
+  
+  
+  <p>join us now! </p>
+  
+ <a href="registro.html">Fill now </a>
+</body>
+
+</html>
